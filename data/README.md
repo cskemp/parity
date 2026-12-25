@@ -23,7 +23,7 @@ Moon phase data are released here for the first time.  A complete version of the
 
 ### Kinship
 
-Kinship data were drawn from Kinbank and a dataset compiled by Murdock (1970). See `rawdata/kinbank/read_kinship.R` and `rawdata/murdock_kinship/read_murdock_kinship.R' for the steps used to prepare kinship data files.
+Kinship data were drawn from Kinbank and a dataset compiled by Murdock (1970). See `rawdata/kinbank/read_kinship.R` and `rawdata/murdock_kinship/read_murdock_kinship.R` for the steps used to prepare kinship data files.
 
 ### Social classification
 
@@ -39,7 +39,7 @@ Life form data were manually transcribed from Appendix B of Brown, C. H. (1984).
 
 ### Spatial demonstratives
 
-Spatial demonstrative systems were drawn from the [repository]( https://github.com/cshnican/spatial_demonstratives ) released to accompany Chen, Futrell, Mahowald (2023), An information-theoretic approach to the typology of spatial demonstratives.  See `rawdata/nintemann_demonstratives/create_lang_csv.py` for the steps used to process the data.
+Spatial demonstrative systems were drawn from the [repository]( https://github.com/cshnican/spatial_demonstratives ) released to accompany Chen, Futrell, Mahowald (2023), An information-theoretic approach to the typology of spatial demonstratives. See `rawdata/nintemann_demonstratives/create_lang_csv.py` and `rawdata/nintemann_demonstratives/read_demonstratives.R` for the steps used to process the data.
 
 ### Other files
 
